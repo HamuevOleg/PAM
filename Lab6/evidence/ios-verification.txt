@@ -1,11 +1,13 @@
-Validated on iPhone 17 Pro simulator, iOS 26.5.
-Isolated Hono API on port 8090.
+Lab 6 iOS verification
+Device: iPhone 17 Pro simulator, iOS 26.5
+Backend: isolated Hono API and SQLite on port 8090
+Scenario: registration, swipe navigation, account sheet, persisted appearance, event details, transfers, pagination, search, saved plan, profile editing, server outage and retry, session restoration and expiry, invalid login and logout.
 
-Xcode build done.                                           28.0s
-flutter: 00:00 +0: Lab 6 redesign with real backend and recovery
 flutter: Captured 01-login
 flutter: Captured 02-registration
 flutter: Captured 03-home-server
+flutter: Captured 17-account-light
+flutter: Captured 18-account-dark
 flutter: Captured 03a-race-details
 flutter: Captured 03b-distance
 flutter: Captured 03c-transfers
@@ -24,5 +26,5 @@ flutter: Captured 12-expired-session
 flutter: Captured 13-wrong-password
 flutter: Captured 14-persisted-plan
 flutter: Captured 15-logout
-flutter: 01:06 +2: All tests passed!
+flutter: 01:18 +2: All tests passed!
 All tests passed.

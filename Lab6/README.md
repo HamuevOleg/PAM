@@ -53,10 +53,18 @@ The default API address is `http://127.0.0.1:8080`, suitable for the iOS simulat
 3. Search the calendar for Iași and switch country filters. Clear search before continuing.
 4. Add a race to the plan, select distance and pace. Show the updated navigation badge, plan and profile totals.
 5. Open carpools. Show the available offers and create a ride or request using the form.
-6. Edit name, biography, pace and season goal. Return to the profile, then switch the theme.
+6. Edit name, biography, pace and season goal. Open the account button on the right and switch between light, dark and automatic appearance.
 7. Sign out and sign in again. The plan and profile remain on the server.
 
 The vector artwork is an illustration, not GPS navigation. Saving participation creates a personal plan entry; it does not purchase an organizer's race ticket. Carpool forms store offers and requests; they do not provide payment or confirmed seat booking.
+
+## Navigation and account menu
+
+Swipe left or right between the five main tabs. Tapping the bottom navigation uses the same 380 ms slide. Each tab keeps its own navigation stack and scroll position. Detail screens and forms retain native iOS back gestures instead of switching tabs. Vertical scrolling remains independent.
+
+The account button in the top-right corner opens a rounded bottom sheet with profile details, appearance choices, a profile shortcut and confirmed logout. Appearance changes use the existing profile API. A failed save leaves the last saved theme selected and displays an inline error. The sheet adapts to smaller screens and larger text.
+
+The system reduced-motion setting disables timed tab and sheet transitions. The navigation implementation uses the [documented StatefulShellRoute navigator container](https://pub.dev/documentation/go_router/latest/go_router/StatefulShellRoute-class.html).
 
 ## Verification
 
@@ -87,6 +95,6 @@ Screenshots from this run are stored in `Lab6/evidence/ios`.
 ### Verified on 29 November 2026
 
 - Static analysis: no issues.
-- Unit and widget suite: 151 tests passed, including small screens, dark mode, large text, navigation, forms, HTTP clients and state models.
+- Unit and widget suite: 158 tests passed, including small screens, dark mode, large text, navigation, forms, HTTP clients and state models.
 - iPhone 17 Pro / iOS 26.5: real API registration, search, pagination, saved participation, profile editing, theme change, service outage/retry, token restoration, expiration, login and logout passed.
-- Twenty-one screenshots are available in `evidence/ios`; `evidence/redesign-preview.jpg` shows the main screens together.
+- Twenty-four screenshots are available in `evidence/ios`; `evidence/redesign-preview.jpg` shows the main screens together.

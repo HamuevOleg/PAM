@@ -19,145 +19,153 @@
 00:01 +15: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/repository_test.dart: Repositories return independent snapshots and immutable race distances
 00:01 +16: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/repository_test.dart: Mock latency leaves a visible loading interval
 00:01 +17: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/http_repository_test.dart
-00:02 +17: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/http_repository_test.dart: entity JSON round trips preserve every editable field
-00:02 +18: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/http_repository_test.dart: HTTP repository encodes query and takes IDs from response
-00:03 +19: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart
-00:04 +19: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Validation boundaries and malformed inputs
-00:04 +20: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Small viewport validates off-screen dropdown and retains its error
-00:05 +21: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Login validates, then go removes login from history
-00:06 +22: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Branches retain filter, scroll, detail ID and back stack
-00:07 +23: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/missing is recoverable
-00:07 +24: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/r1/distance/abc is recoverable
-00:07 +25: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/r1/distance/42.2 is recoverable
-00:07 +26: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /no-such-page is recoverable
-00:07 +27: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /transfers/unknown/offer is recoverable
-00:07 +28: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Trip form driver=true rejects errors, writes valid values through the repository
-00:10 +29: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Trip form driver=false rejects errors, writes valid values through the repository
-00:11 +30: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Participation edits a saved entry after validating its fields
-00:11 +31: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Profile validation and logout: cancel, dismiss, confirm
-00:12 +32: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart
-00:13 +32: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Removing and restoring a plan entry updates details, badge and profile
-00:15 +33: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Repository failures still use the existing error and retry UI
-00:15 +34: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: A failed profile save keeps input, then retry updates the passport
-00:16 +35: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Invalid profile goals are rejected and theme changes affect the app
-00:17 +36: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart
-00:17 +36: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration password and exact confirmation boundaries
-00:17 +37: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration returns to login without losing typed email
-00:18 +38: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Direct registration link has a working back action
-00:18 +39: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Small screen validates every off-screen registration field
-00:19 +40: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Changing original password invalidates a previously matching confirmation
-00:19 +41: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration supports Brightness.dark, large text and password visibility
-00:19 +42: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration supports Brightness.light, large text and password visibility
-00:19 +43: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart
-00:20 +43: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:21 +44: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:21 +45: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +46: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +47: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +48: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +49: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +50: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:22 +51: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +52: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +53: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +54: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +55: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +56: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +57: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +58: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:23 +59: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +60: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 320.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +61: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +62: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +63: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +64: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +65: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +66: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +67: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +68: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:24 +69: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +70: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +71: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +72: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +73: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +74: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +75: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +76: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +77: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +78: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 430.0 / Brightness.light / 1.2, scroll without overflow
-00:25 +79: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:25 +80: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:25 +81: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +82: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +83: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +84: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +85: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +86: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +87: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +88: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +89: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +90: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +91: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +92: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:26 +93: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:27 +94: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:27 +95: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:27 +96: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
-00:27 +97: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +98: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +99: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +100: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +101: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +102: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +103: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +104: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +105: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:27 +106: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +107: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +108: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +109: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +110: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +111: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +112: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +113: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +114: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 390.0 / Brightness.light / 1.6, scroll without overflow
-00:28 +115: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r4 opens the same city and distance
-00:28 +116: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r3 opens the same city and distance
-00:29 +117: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r1 opens the same city and distance
-00:29 +118: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r7 opens the same city and distance
-00:30 +119: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home reaches calendar and returns
-00:30 +120: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Distance 10.0 opens from event, keeps race and returns
-00:30 +121: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Distance 21.1 opens from event, keeps race and returns
-00:30 +122: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Mock data has valid references and required list sizes
-00:30 +123: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart
-00:31 +123: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: login stores only a token and normalizes email
-00:31 +124: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: registration sends name and accepts 201
-00:31 +125: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 401 clears token before notifying the composition root
-00:31 +126: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: a delayed 401 cannot erase a newer session
-00:31 +127: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid credentials stay on auth without firing session expiry
-00:31 +128: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates EMAIL_TAKEN without displaying server prose
-00:31 +129: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates VALIDATION_ERROR without displaying server prose
-00:31 +130: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates NOT_FOUND without displaying server prose
-00:31 +131: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport SocketException becomes a readable error
-00:31 +132: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport ClientException becomes a readable error
-00:31 +133: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport TimeoutException becomes a readable error
-00:31 +134: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body <html>bad gateway</html> becomes a protocol error
-00:31 +135: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body {"title":42} becomes a protocol error
-00:31 +136: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body [] becomes a protocol error
-00:31 +137: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 500 with HTML has a safe fallback
-00:31 +138: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 204 delete never attempts JSON parsing
-00:31 +139: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: timeout includes a stalled response body
-00:31 +140: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: empty token never authenticates
-00:31 +141: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart
-00:32 +141: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Loading and all mutations notify every subscriber
-00:32 +142: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Failed writes keep data and failed loads can be retried
-00:32 +143: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: A later load wins over an older response
-00:32 +144: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Duplicate submission is rejected and disposal ignores a late result
-00:32 +145: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Disposal while loading never notifies a disposed model
-00:32 +146: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart
-00:32 +146: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Route draws progressively, completes and can replay
-00:33 +147: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Reduced motion shows complete route without animated frames
-00:33 +148: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Changing distance restarts with the other route
-00:33 +149: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Changing city at the same distance restarts the correct artwork
-00:33 +150: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Leaving mid-animation disposes the ticker
-00:33 +151: All tests passed!
+00:03 +17: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/http_repository_test.dart: entity JSON round trips preserve every editable field
+00:03 +18: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/http_repository_test.dart: HTTP repository encodes query and takes IDs from response
+00:03 +19: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart
+00:04 +19: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Swipe follows the finger and switches branches in both directions
+00:05 +20: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Tab taps animate and a rapid second selection wins
+00:05 +21: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Nested forms retain data and do not swipe to another branch
+00:06 +22: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Account sheet saves appearance, survives errors and opens profile
+00:07 +23: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Account sheet closes, cancels logout and confirms logout
+00:07 +24: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Account sheet supports small screens and large text
+00:07 +25: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/motion_account_test.dart: Reduced motion changes tabs without a timed slide
+00:07 +26: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart
+00:08 +26: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Validation boundaries and malformed inputs
+00:08 +27: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Small viewport validates off-screen dropdown and retains its error
+00:10 +28: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Login validates, then go removes login from history
+00:10 +29: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Branches retain filter, scroll, detail ID and back stack
+00:11 +30: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/missing is recoverable
+00:11 +31: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/r1/distance/abc is recoverable
+00:11 +32: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /races/r1/distance/42.2 is recoverable
+00:12 +33: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /no-such-page is recoverable
+00:12 +34: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Bad link /transfers/unknown/offer is recoverable
+00:12 +35: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Trip form driver=true rejects errors, writes valid values through the repository
+00:13 +36: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Trip form driver=false rejects errors, writes valid values through the repository
+00:13 +37: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Participation edits a saved entry after validating its fields
+00:13 +38: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/navigation_forms_test.dart: Profile validation and logout: cancel, dismiss, confirm
+00:14 +39: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart
+00:15 +39: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Removing and restoring a plan entry updates details, badge and profile
+00:18 +40: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Repository failures still use the existing error and retry UI
+00:19 +41: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: A failed profile save keeps input, then retry updates the passport
+00:20 +42: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/lab4_flow_test.dart: Invalid profile goals are rejected and theme changes affect the app
+00:21 +43: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart
+00:22 +43: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration password and exact confirmation boundaries
+00:22 +44: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration returns to login without losing typed email
+00:24 +45: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Direct registration link has a working back action
+00:24 +46: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Small screen validates every off-screen registration field
+00:24 +47: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Changing original password invalidates a previously matching confirmation
+00:25 +48: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration supports Brightness.dark, large text and password visibility
+00:26 +49: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/registration_test.dart: Registration supports Brightness.light, large text and password visibility
+00:26 +50: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart
+00:27 +50: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:32 +51: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:33 +52: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:33 +53: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:33 +54: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:34 +55: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:34 +56: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:35 +57: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:35 +58: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:36 +59: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:36 +60: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:36 +61: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:36 +62: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:37 +63: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +64: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +65: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +66: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +67: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 320.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +68: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:38 +69: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:39 +70: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:39 +71: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:39 +72: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:39 +73: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:39 +74: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +75: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +76: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +77: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +78: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +79: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:40 +80: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:41 +81: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:41 +82: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:41 +83: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:41 +84: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:42 +85: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 430.0 / Brightness.light / 1.2, scroll without overflow
+00:42 +86: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:42 +87: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:42 +88: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:42 +89: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:42 +90: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:42 +91: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +92: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +93: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +94: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +95: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +96: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +97: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:43 +98: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:44 +99: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:44 +100: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:44 +101: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:46 +102: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:46 +103: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 390.0 / Brightness.dark / 1.0, scroll without overflow
+00:46 +104: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 0 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:47 +105: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 1 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:47 +106: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 2 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:47 +107: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 3 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:47 +108: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 4 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:48 +109: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 5 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:49 +110: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 6 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:49 +111: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 7 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:49 +112: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 8 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:50 +113: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 9 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:50 +114: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 10 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:50 +115: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 11 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:50 +116: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 12 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +117: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 13 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +118: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 14 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +119: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 15 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +120: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 16 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +121: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Screen 17 at width 390.0 / Brightness.light / 1.6, scroll without overflow
+00:51 +122: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r4 opens the same city and distance
+00:52 +123: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r3 opens the same city and distance
+00:53 +124: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r1 opens the same city and distance
+00:53 +125: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home preview r7 opens the same city and distance
+00:53 +126: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Home reaches calendar and returns
+00:54 +127: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Distance 10.0 opens from event, keeps race and returns
+00:54 +128: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Distance 21.1 opens from event, keeps race and returns
+00:55 +129: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/widget_test.dart: Mock data has valid references and required list sizes
+00:55 +130: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart
+00:57 +130: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: login stores only a token and normalizes email
+00:57 +131: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: registration sends name and accepts 201
+00:57 +132: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 401 clears token before notifying the composition root
+00:57 +133: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: a delayed 401 cannot erase a newer session
+00:57 +134: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid credentials stay on auth without firing session expiry
+00:57 +135: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates EMAIL_TAKEN without displaying server prose
+00:57 +136: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates VALIDATION_ERROR without displaying server prose
+00:57 +137: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: translates NOT_FOUND without displaying server prose
+00:57 +138: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport SocketException becomes a readable error
+00:57 +139: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport ClientException becomes a readable error
+00:57 +140: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: transport TimeoutException becomes a readable error
+00:57 +141: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body <html>bad gateway</html> becomes a protocol error
+00:57 +142: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body {"title":42} becomes a protocol error
+00:57 +143: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: invalid success body [] becomes a protocol error
+00:57 +144: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 500 with HTML has a safe fallback
+00:57 +145: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: 204 delete never attempts JSON parsing
+00:57 +146: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: timeout includes a stalled response body
+00:57 +147: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/api_client_test.dart: empty token never authenticates
+00:57 +148: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart
+00:58 +148: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Loading and all mutations notify every subscriber
+00:58 +149: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Failed writes keep data and failed loads can be retried
+00:58 +150: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: A later load wins over an older response
+00:58 +151: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Duplicate submission is rejected and disposal ignores a late result
+00:58 +152: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/state_model_test.dart: Disposal while loading never notifies a disposed model
+00:58 +153: loading /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart
+01:01 +153: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Route draws progressively, completes and can replay
+01:02 +154: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Reduced motion shows complete route without animated frames
+01:02 +155: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Changing distance restarts with the other route
+01:03 +156: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Changing city at the same distance restarts the correct artwork
+01:03 +157: /Users/oleg.rune/Desktop/PAM/Lab2/run_baza/test/animated_route_test.dart: Leaving mid-animation disposes the ticker
+01:03 +158: All tests passed!

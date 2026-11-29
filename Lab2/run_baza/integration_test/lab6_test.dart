@@ -9,6 +9,8 @@ import 'package:run_baza/data/session_controller.dart';
 import 'package:run_baza/data/token_store.dart';
 import 'package:run_baza/models/race_catalog.dart';
 import 'package:run_baza/models/plan_model.dart';
+import 'package:run_baza/models/profile_model.dart';
+import 'package:run_baza/data/runner_profile.dart';
 import 'package:run_baza/widgets/data_status.dart';
 
 void main() {
@@ -26,13 +28,21 @@ void main() {
           (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
         )
         .last;
+    Future<void> revealField(Finder finder) async {
+      final target = tester.element(finder);
+      final scrollable = Scrollable.maybeOf(target, axis: Axis.vertical);
+      if (scrollable != null) {
+        await scrollable.position.ensureVisible(target.findRenderObject()!);
+      }
+    }
+
     Future<void> tap(Finder f) async {
       FocusManager.instance.primaryFocus?.unfocus();
       await tester.pumpAndSettle();
       if (f.evaluate().isEmpty) {
         await tester.scrollUntilVisible(f, 350, scrollable: scroll());
       }
-      await tester.ensureVisible(f);
+      await revealField(f);
       await tester.pumpAndSettle();
       final gesture = await tester.startGesture(tester.getCenter(f));
       await tester.pump(const Duration(milliseconds: 80));
@@ -45,7 +55,7 @@ void main() {
       if (f.evaluate().isEmpty) {
         await tester.scrollUntilVisible(f, 300, scrollable: scroll());
       }
-      await tester.ensureVisible(f);
+      await revealField(f);
       FocusManager.instance.primaryFocus?.unfocus();
       await tester.pumpAndSettle();
       final widget = tester.widget(f);
@@ -99,6 +109,35 @@ void main() {
     expect(session.signedIn, isTrue);
     expect(await tokens.read(), isNotNull);
     await shot('03-home-server');
+    final pager = find.byKey(const Key('branch-pager'));
+    final gesture = await tester.startGesture(tester.getCenter(pager));
+    await gesture.moveBy(const Offset(-24, 0));
+    await tester.pump();
+    await gesture.moveBy(const Offset(-170, 0));
+    await tester.pump();
+    await binding.takeScreenshot('16-swipe-midpoint');
+    await gesture.moveBy(const Offset(-190, 0));
+    await gesture.up();
+    await tester.pumpAndSettle();
+    expect(router.routeInformationProvider.value.uri.path, '/races');
+    await tester.drag(pager, const Offset(370, 0));
+    await tester.pumpAndSettle();
+    expect(router.routeInformationProvider.value.uri.path, '/home');
+    await tap(find.byKey(const Key('account-menu')));
+    await shot('17-account-light');
+    await tap(find.byKey(const Key('sheet-theme-dark')));
+    expect(
+      tester
+          .element(find.byKey(const Key('account-sheet')))
+          .read<ProfileModel>()
+          .profile!
+          .appearance,
+      AppAppearance.dark,
+    );
+    await shot('18-account-dark');
+    await tap(find.byKey(const Key('sheet-theme-light')));
+    await tap(find.byKey(const Key('close-account-sheet')));
+
     await route('/races/r1');
     await shot('03a-race-details');
     await route('/races/r1/distance/21.1');
