@@ -98,3 +98,10 @@ Screenshots from this run are stored in `Lab6/evidence/ios`.
 - Unit and widget suite: 158 tests passed, including small screens, dark mode, large text, navigation, forms, HTTP clients and state models.
 - iPhone 17 Pro / iOS 26.5: real API registration, search, pagination, saved participation, profile editing, theme change, service outage/retry, token restoration, expiration, login and logout passed.
 - Twenty-four screenshots are available in `evidence/ios`; `evidence/redesign-preview.jpg` shows the main screens together.
+
+## Report
+
+- [Word report](Reports/PAM_L6_HamuevOleg.docx)
+- [PDF report](Reports/PAM_L6_HamuevOleg.pdf)
+
+The 16-page report covers the full project, the Lab 6 redesign, swipe navigation, account appearance, real iOS screenshots and recorded verification results.
