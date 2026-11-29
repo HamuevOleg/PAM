@@ -119,104 +119,112 @@ class _SettingsScreenState extends State<SettingsScreen> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(22, 8, 22, 28),
         children: [
-          const Eyebrow('04 / БЕГОВОЙ ПАСПОРТ'),
-          const SizedBox(height: 18),
-          Semantics(
-            container: true,
-            label: 'Беговой паспорт',
+          Reveal(
             child: CutPanel(
-              color: const Color(0xFF252820),
+              padding: EdgeInsets.zero,
               child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Row(
-                    children: [
-                      const Expanded(
-                        child: Text(
-                          'RUNBAZA  /  RUNNER',
-                          style: TextStyle(
-                            color: Color(0xFFE9F29B),
-                            fontSize: 11,
-                            fontWeight: FontWeight.w700,
-                            letterSpacing: 1.6,
+                  Container(
+                    color: ink,
+                    child: Stack(
+                      children: [
+                        const Positioned(
+                          right: -35,
+                          top: -30,
+                          width: 240,
+                          child: TrackArt(height: 200),
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.all(24),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Text(
+                                'RUNBAZA RUNNER',
+                                style: TextStyle(
+                                  color: volt,
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w700,
+                                  letterSpacing: 2,
+                                ),
+                              ),
+                              const SizedBox(height: 30),
+                              RunnerAvatar(
+                                name: profile.name,
+                                variant: profile.avatar,
+                                size: 86,
+                              ),
+                              const SizedBox(height: 18),
+                              Text(
+                                profile.name,
+                                key: const Key('profile-display-name'),
+                                style: t.textTheme.headlineLarge?.copyWith(
+                                  color: Colors.white,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              Text(
+                                profile.city,
+                                style: const TextStyle(
+                                  color: Color(0xFFC7D5CC),
+                                ),
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                      Icon(
-                        Icons.fingerprint,
-                        color: Colors.white.withValues(alpha: .5),
-                        size: 27,
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
-                  const SizedBox(height: 26),
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      RunnerAvatar(name: profile.name, variant: profile.avatar),
-                      const SizedBox(width: 18),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
+                  Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          profile.bio.isEmpty
+                              ? 'У каждого бегуна своя история.'
+                              : profile.bio,
+                          style: t.textTheme.bodyLarge,
+                        ),
+                        const SizedBox(height: 20),
+                        Row(
                           children: [
-                            Text(
-                              profile.name,
-                              key: const Key('profile-display-name'),
-                              style: t.textTheme.headlineMedium?.copyWith(
-                                color: Colors.white,
-                              ),
+                            Expanded(
+                              child: Metric(profile.pace, 'темп, мин/км'),
                             ),
-                            const SizedBox(height: 8),
-                            Text(
-                              profile.city,
-                              style: const TextStyle(color: Color(0xFFCCD0BE)),
+                            Expanded(
+                              child: Metric(
+                                '${profile.preferredDistance}',
+                                'любимая дистанция, км',
+                              ),
                             ),
                           ],
                         ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 22),
-                  Text(
-                    profile.bio.isEmpty
-                        ? 'У каждого бегуна своя история.'
-                        : profile.bio,
-                    style: const TextStyle(
-                      color: Color(0xFFCCD0BE),
-                      height: 1.5,
-                    ),
-                  ),
-                  const SizedBox(height: 22),
-                  Divider(color: Colors.white.withValues(alpha: .18)),
-                  const SizedBox(height: 18),
-                  Wrap(
-                    spacing: 28,
-                    runSpacing: 14,
-                    children: [
-                      _PassportValue(profile.pace, 'МИН / КМ'),
-                      _PassportValue(
-                        '${profile.preferredDistance}',
-                        'ЛЮБИМАЯ ДИСТАНЦИЯ, КМ',
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 20),
-                  Text(
-                    profile.email,
-                    style: const TextStyle(
-                      color: Color(0xFFCCD0BE),
-                      fontSize: 12,
+                        const SizedBox(height: 20),
+                        const Divider(),
+                        const SizedBox(height: 16),
+                        Text(
+                          profile.email,
+                          style: t.textTheme.bodySmall?.copyWith(
+                            color: s.onSurfaceVariant,
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        SizedBox(
+                          width: double.infinity,
+                          child: OutlinedButton.icon(
+                            onPressed: () => context.push('/profile/edit'),
+                            icon: const Icon(Icons.tune, size: 18),
+                            label: const Text('Настроить мой профиль'),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ],
               ),
             ),
-          ),
-          const SizedBox(height: 14),
-          OutlinedButton.icon(
-            onPressed: () => context.push('/profile/edit'),
-            icon: const Icon(Icons.tune, size: 18),
-            label: const Text('Настроить мой профиль'),
           ),
           const SectionHeading('01', 'Мой сезон'),
           CutPanel(
@@ -374,32 +382,4 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ),
     );
   }
-}
-
-class _PassportValue extends StatelessWidget {
-  final String value, label;
-  const _PassportValue(this.value, this.label);
-  @override
-  Widget build(BuildContext context) => Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [
-      Text(
-        value,
-        style: const TextStyle(
-          color: Colors.white,
-          fontSize: 26,
-          fontWeight: FontWeight.w600,
-        ),
-      ),
-      const SizedBox(height: 5),
-      Text(
-        label,
-        style: const TextStyle(
-          color: Color(0xFFCCD0BE),
-          fontSize: 9,
-          letterSpacing: .8,
-        ),
-      ),
-    ],
-  );
 }

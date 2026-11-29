@@ -8,7 +8,6 @@ import 'package:go_router/go_router.dart';
 
 import '../widgets/design.dart';
 import '../forms/validators.dart';
-import '../widgets/event_glyph.dart';
 
 class LoginScreen extends StatefulWidget {
   final ValueChanged<String>? onSignedIn;
@@ -59,7 +58,7 @@ class _LoginScreenState extends State<LoginScreen> {
     final t = Theme.of(context);
     final s = t.colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Вход')),
+      appBar: AppBar(toolbarHeight: 16),
       body: SafeArea(
         child: Form(
           key: _formKey,
@@ -71,20 +70,13 @@ class _LoginScreenState extends State<LoginScreen> {
               Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  const Eyebrow('RUNBAZA / ТВОЯ ТОЧКА СБОРА'),
-                  const SizedBox(height: 20),
-                  CutPanel(
-                    color: s.surfaceContainerHighest,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Твой темп.\nТвои люди.',
-                          style: t.textTheme.headlineLarge,
-                        ),
-                        const EventGlyph(kind: 'course', height: 138),
-                        const Eyebrow('УВИДИМСЯ НА СТАРТЕ'),
-                      ],
+                  const BrandMark(),
+                  const SizedBox(height: 24),
+                  const Reveal(
+                    child: IntroPanel(
+                      label: 'БЕГ НАЧИНАЕТСЯ С ТЕБЯ',
+                      title: 'Твой темп.\nТвои люди.',
+                      description: 'Выбирай старты, собирай сезон и находи компанию в дорогу.',
                     ),
                   ),
                   const SizedBox(height: 28),

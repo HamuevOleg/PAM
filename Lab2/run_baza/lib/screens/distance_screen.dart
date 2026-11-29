@@ -91,8 +91,8 @@ class DistanceScreen extends StatelessWidget {
                             profile.number,
                             style: t.textTheme.displaySmall?.copyWith(
                               fontSize: profile.isHalf ? 104 : 120,
-                              fontWeight: FontWeight.w500,
-                              letterSpacing: -6,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: -7,
                               color: s.primary,
                               height: 1,
                             ),
@@ -283,6 +283,7 @@ class _Checklist extends StatelessWidget {
           height: 32,
           alignment: Alignment.center,
           decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(10),
             border: Border.all(
               color: Theme.of(context).colorScheme.outlineVariant,
             ),

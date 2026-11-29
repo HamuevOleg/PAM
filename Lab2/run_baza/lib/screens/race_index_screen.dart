@@ -75,11 +75,18 @@ class _RaceIndexScreenState extends State<RaceIndexScreen> {
         key: const PageStorageKey('race-list'),
         padding: const EdgeInsets.all(22),
         children: [
-          const Eyebrow('01 / НАЙТИ СОБЫТИЕ'),
-          const SizedBox(height: 16),
+          const Eyebrow('ТВОЯ СЛЕДУЮЩАЯ ИСТОРИЯ'),
+          const SizedBox(height: 12),
           Text(
-            'У каждого старта\nсвой характер.',
+            'Найди свой\nследующий старт.',
             style: theme.textTheme.headlineLarge,
+          ),
+          const SizedBox(height: 12),
+          Text(
+            'Шоссе, трейлы и новые города.',
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
           ),
           const SizedBox(height: 24),
           TextField(

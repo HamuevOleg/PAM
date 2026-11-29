@@ -42,13 +42,12 @@ class MyPlanScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(22),
         children: [
-          const Eyebrow('03 / ЛИЧНЫЙ СЕЗОН'),
-          const SizedBox(height: 16),
-          Text(
-            'Большие планы.\nТвои старты.',
-            style: t.textTheme.headlineLarge,
+          const IntroPanel(
+            label: 'ЛИЧНЫЙ СЕЗОН',
+            title: 'Большие планы.\nТвои старты.',
+            description: 'Сохрани событие, выбери дистанцию и подготовься к своей следующей истории.',
           ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 18),
           CutPanel(
             color: t.colorScheme.surfaceContainerHighest,
             child: Column(

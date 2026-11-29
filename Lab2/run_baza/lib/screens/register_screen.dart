@@ -72,7 +72,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
         title: const Text('Регистрация'),
@@ -96,37 +95,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Eyebrow('RUNBAZA / ПЕРВЫЙ ШАГ'),
-                    const SizedBox(height: 18),
-                    CutPanel(
-                      color: theme.colorScheme.surfaceContainerHighest,
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              const Expanded(
-                                child: Eyebrow('ТВОЙ БЕГОВОЙ ПАСПОРТ'),
-                              ),
-                              Icon(
-                                Icons.fingerprint,
-                                size: 36,
-                                color: theme.colorScheme.primary,
-                              ),
-                            ],
-                          ),
-                          const SizedBox(height: 16),
-                          Text(
-                            'Начни свою\nисторию бега.',
-                            style: theme.textTheme.headlineLarge,
-                          ),
-                          const SizedBox(height: 12),
-                          const Text(
-                            'Забеги, попутчики и планы — в одном месте.',
-                          ),
-                        ],
-                      ),
+                    const IntroPanel(
+                      label: 'ТВОЙ БЕГОВОЙ ПАСПОРТ',
+                      title: 'Всё начинается\nс первого шага.',
+                      description: 'Создай профиль и собери свой сезон.',
                     ),
                     const SizedBox(height: 26),
                     TextFormField(

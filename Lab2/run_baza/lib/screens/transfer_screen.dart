@@ -37,13 +37,13 @@ class TransferScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(22),
         children: [
-          const Eyebrow('02 / ПОПУТЧИКИ'),
-          const SizedBox(height: 16),
-          Text(
-            'Раздели дорогу.\nРаздели эмоции.',
-            style: t.textTheme.headlineLarge,
+          const IntroPanel(
+            label: 'ПОПУТЧИКИ',
+            title: 'Раздели дорогу.\nРаздели эмоции.',
+            description:
+                'Договоритесь о поездке до старта. Все детали в одном месте.',
           ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 20),
           CutPanel(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

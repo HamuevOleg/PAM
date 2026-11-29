@@ -6,14 +6,15 @@ import 'package:provider/provider.dart';
 import '../models/race_catalog.dart';
 import '../widgets/data_status.dart';
 import '../widgets/design.dart';
-import '../widgets/race_card.dart';
+import '../models/transfer_models.dart';
 
 class TransfersIndexScreen extends StatelessWidget {
   const TransfersIndexScreen({super.key});
   @override
   Widget build(BuildContext context) {
     final catalog = context.watch<RaceCatalog>();
-    final state = dataScreenState(context, 'Попутки', [catalog]);
+    final offers = context.watch<OfferModel>();
+    final state = dataScreenState(context, 'Попутки', [catalog, offers]);
     if (state != null) return state;
     final races = catalog.records;
     return Scaffold(
@@ -21,18 +22,40 @@ class TransfersIndexScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(22),
         children: [
-          const Eyebrow('02 / ОДНА ДОРОГА — ОБЩИЙ СТАРТ'),
-          const SizedBox(height: 16),
-          Text('С кем едем?', style: Theme.of(context).textTheme.headlineLarge),
-          const SizedBox(height: 12),
-          const Text(
-            'Выбери забег, чтобы найти попутчиков или предложить поездку.',
+          const IntroPanel(
+            label: 'ПОПУТЧИКИ',
+            title: 'Одна дорога.\nОбщий старт.',
+            description:
+                'Выбери событие, найди место в машине или собери свою команду.',
           ),
-          const SizedBox(height: 24),
+          const SectionHeading('01', 'Куда отправимся?'),
           for (final race in races)
-            RaceCard(
-              race: race,
-              onTap: () => context.push('/transfers/${race.id}'),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: CutPanel(
+                padding: EdgeInsets.zero,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.all(18),
+                  leading: CircleAvatar(
+                    backgroundColor: Theme.of(context)
+                        .colorScheme
+                        .primaryContainer,
+                    child: const Icon(Icons.directions_car_outlined),
+                  ),
+                  title: Text(
+                    race.city,
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: Text(
+                      '${race.title}\n${race.date} · ${offers.records.where((o) => o.raceId == race.id).fold<int>(0, (n, o) => n + o.freeSeats)} свободных мест',
+                    ),
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => context.push('/transfers/${race.id}'),
+                ),
+              ),
             ),
         ],
       ),

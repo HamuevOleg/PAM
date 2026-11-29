@@ -3,14 +3,13 @@ import 'package:go_router/go_router.dart';
 
 import 'package:provider/provider.dart';
 
-import '../data/race.dart';
 import '../models/race_catalog.dart';
 import '../models/plan_model.dart';
 import '../widgets/plan_actions.dart';
 import '../widgets/data_status.dart';
 import 'not_found_screen.dart';
 import '../widgets/design.dart';
-import '../widgets/race_motif.dart';
+import '../widgets/race_card.dart';
 import '../widgets/status_badge.dart';
 import '../widgets/info_row.dart';
 import '../widgets/distance_option.dart';
@@ -88,10 +87,8 @@ class RaceDetailsScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(22),
         children: [
-          Eyebrow('${race.type} / ${race.locationLabel}'),
-          const SizedBox(height: 14),
-          Text(race.title, style: t.textTheme.headlineLarge),
-          const SizedBox(height: 14),
+          Reveal(child: RacePoster(race: race)),
+          const SizedBox(height: 18),
           StatusBadge(status: race.status),
           if (entry != null)
             Padding(
@@ -122,46 +119,15 @@ class RaceDetailsScreen extends StatelessWidget {
                 ],
               ),
             ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 18),
           CutPanel(
-            color: s.surfaceContainerHighest,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+            child: Row(
               children: [
-                Row(
-                  children: [
-                    Expanded(child: Eyebrow('${race.city} / ${race.code}')),
-                    const Icon(Icons.north_east, size: 18),
-                  ],
+                Icon(Icons.place_outlined, color: s.primary),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(race.venue, style: t.textTheme.bodyMedium),
                 ),
-                Row(
-                  children: [
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            race.date.substring(0, 2),
-                            style: t.textTheme.displaySmall?.copyWith(
-                              fontSize: 66,
-                              fontWeight: FontWeight.w500,
-                            ),
-                          ),
-                          Text(
-                            '${race.date.substring(3)} / ${race.time}',
-                            style: t.textTheme.bodySmall,
-                          ),
-                        ],
-                      ),
-                    ),
-                    Expanded(
-                      child: RaceEmblem(motif: motifForRace(race), height: 150),
-                    ),
-                  ],
-                ),
-                const Divider(),
-                const SizedBox(height: 14),
-                Text(race.venue, style: t.textTheme.bodyMedium),
               ],
             ),
           ),
