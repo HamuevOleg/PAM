@@ -1,3 +1,5 @@
+import '../widgets/account_sheet.dart';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -18,7 +20,10 @@ class TransfersIndexScreen extends StatelessWidget {
     if (state != null) return state;
     final races = catalog.records;
     return Scaffold(
-      appBar: AppBar(title: const Text('Попутки')),
+      appBar: AppBar(
+        title: const Text('Попутки'),
+        actions: const [AccountButton(), SizedBox(width: 8)],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(22),
         children: [

@@ -1,3 +1,5 @@
+import '../widgets/account_sheet.dart';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
@@ -37,6 +39,7 @@ class MyPlanScreen extends StatelessWidget {
             onPressed: () => context.read<PlanModel>().load(),
             icon: const Icon(Icons.refresh),
           ),
+          const AccountButton(),
         ],
       ),
       body: ListView(

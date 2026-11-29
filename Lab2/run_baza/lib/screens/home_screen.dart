@@ -1,3 +1,5 @@
+import '../widgets/account_sheet.dart';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
@@ -34,18 +36,7 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const BrandMark(),
-        actions: [
-          IconButton(
-            tooltip: 'Профиль',
-            onPressed: () => context.go('/profile'),
-            icon: CircleAvatar(
-              radius: 18,
-              backgroundColor: s.primaryContainer,
-              child: Icon(Icons.person_outline, size: 20, color: s.primary),
-            ),
-          ),
-          const SizedBox(width: 8),
-        ],
+        actions: [const AccountButton(), const SizedBox(width: 8)],
       ),
       body: RefreshIndicator(
         onRefresh: () async {

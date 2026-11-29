@@ -157,7 +157,15 @@ void main() {
     await tester.drag(list, const Offset(0, -550));
     await tester.pumpAndSettle();
     final offset = tester
-        .state<ScrollableState>(find.byType(Scrollable).first)
+        .state<ScrollableState>(
+          find
+              .byWidgetPredicate(
+                (widget) =>
+                    widget is Scrollable &&
+                    widget.axisDirection == AxisDirection.down,
+              )
+              .first,
+        )
         .position
         .pixels;
     await tester.tap(find.text('Мой план'));
@@ -166,7 +174,15 @@ void main() {
     await tester.pumpAndSettle();
     expect(
       tester
-          .state<ScrollableState>(find.byType(Scrollable).first)
+          .state<ScrollableState>(
+            find
+                .byWidgetPredicate(
+                  (widget) =>
+                      widget is Scrollable &&
+                      widget.axisDirection == AxisDirection.down,
+                )
+                .first,
+          )
           .position
           .pixels,
       closeTo(offset, 1),

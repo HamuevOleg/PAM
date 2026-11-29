@@ -82,10 +82,15 @@ class BrandMark extends StatelessWidget {
         child: const Icon(Icons.route_rounded, color: volt, size: 23),
       ),
       const SizedBox(width: 10),
-      Text(
-        'RUNBAZA',
-        style: Theme.of(context).textTheme.titleLarge
-            ?.copyWith(fontSize: 20, letterSpacing: -.8),
+      Flexible(
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(
+            'RUNBAZA',
+            style: Theme.of(context).textTheme.titleLarge
+                ?.copyWith(fontSize: 20, letterSpacing: -.8),
+          ),
+        ),
       ),
     ],
   );

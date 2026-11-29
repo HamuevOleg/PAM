@@ -111,7 +111,13 @@ void main() {
       await tester.scrollUntilVisible(
         option,
         350,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find
+            .byWidgetPredicate(
+              (widget) =>
+                  widget is Scrollable &&
+                  widget.axisDirection == AxisDirection.down,
+            )
+            .first,
       );
       await Scrollable.ensureVisible(tester.element(option), alignment: 0.5);
       await tester.pumpAndSettle();
@@ -151,7 +157,13 @@ void main() {
       await tester.scrollUntilVisible(
         choice,
         250,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find
+            .byWidgetPredicate(
+              (widget) =>
+                  widget is Scrollable &&
+                  widget.axisDirection == AxisDirection.down,
+            )
+            .first,
       );
       await tester.tap(choice);
       await tester.pumpAndSettle();

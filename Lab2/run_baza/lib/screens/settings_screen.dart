@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
-import '../data/session_controller.dart';
-import '../data/result.dart';
+import '../widgets/account_sheet.dart';
 import '../data/runner_profile.dart';
 import '../models/profile_model.dart';
 import '../models/collection_model.dart';
@@ -24,36 +23,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final error = await context.read<ProfileModel>().save(profile);
     if (!mounted || error == null) return;
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(error)));
-  }
-
-  Future<void> _logout() async {
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text('Выйти из профиля?'),
-        content: const Text(
-          'Ты сможешь войти снова. Незавершённые изменения формы не сохранятся.',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: const Text('Остаться'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: const Text('Выйти'),
-          ),
-        ],
-      ),
-    );
-    if (!mounted || confirmed != true) return;
-    final result = await context.read<SessionController>().logout();
-    if (!mounted) return;
-    if (result case Err(:final msg)) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
-    } else {
-      context.go('/login');
-    }
   }
 
   @override
@@ -113,6 +82,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             onPressed: () => context.push('/profile/edit'),
             icon: const Icon(Icons.edit_outlined),
           ),
+          const AccountButton(),
           const SizedBox(width: 8),
         ],
       ),
@@ -368,7 +338,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           const SizedBox(height: 24),
           OutlinedButton.icon(
             key: const Key('logout'),
-            onPressed: _logout,
+            onPressed: () => confirmLogout(context),
             icon: const Icon(Icons.logout, size: 18),
             label: const Text('Выйти из профиля'),
           ),

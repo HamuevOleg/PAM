@@ -1,3 +1,5 @@
+import '../widgets/account_sheet.dart';
+
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -68,6 +70,7 @@ class _RaceIndexScreenState extends State<RaceIndexScreen> {
             onPressed: () => catalog.load(),
             icon: const Icon(Icons.refresh),
           ),
+          const AccountButton(),
         ],
       ),
       body: ListView(

@@ -4,6 +4,7 @@ import 'data/session_controller.dart';
 import 'screens/profile_form_screen.dart';
 
 import 'widgets/app_shell.dart';
+import 'widgets/branch_pager.dart';
 import 'screens/register_screen.dart';
 
 import 'screens/home_screen.dart';
@@ -40,11 +41,14 @@ GoRouter createRouter({
         path: '/register',
         builder: (context, state) => const RegisterScreen(),
       ),
-      StatefulShellRoute.indexedStack(
+      StatefulShellRoute(
+        navigatorContainerBuilder: (context, shell, children) =>
+            BranchPager(shell: shell, children: children),
         builder: (context, state, navigationShell) =>
             AppShell(navigationShell: navigationShell),
         branches: [
           StatefulShellBranch(
+            preload: true,
             routes: [
               GoRoute(
                 path: '/home',
@@ -53,6 +57,7 @@ GoRouter createRouter({
             ],
           ),
           StatefulShellBranch(
+            preload: true,
             routes: [
               GoRoute(
                 path: '/races',
@@ -85,6 +90,7 @@ GoRouter createRouter({
             ],
           ),
           StatefulShellBranch(
+            preload: true,
             routes: [
               GoRoute(
                 path: '/transfers',
@@ -116,6 +122,7 @@ GoRouter createRouter({
             ],
           ),
           StatefulShellBranch(
+            preload: true,
             routes: [
               GoRoute(
                 path: '/plan',
@@ -124,6 +131,7 @@ GoRouter createRouter({
             ],
           ),
           StatefulShellBranch(
+            preload: true,
             routes: [
               GoRoute(
                 path: '/profile',

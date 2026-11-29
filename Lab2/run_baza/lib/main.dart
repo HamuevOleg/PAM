@@ -208,6 +208,8 @@ class _RunBazaAppState extends State<RunBazaApp> {
                 ?.appearance;
             return MaterialApp.router(
               title: 'RunBaza',
+              themeAnimationDuration: const Duration(milliseconds: 320),
+              themeAnimationCurve: Curves.easeOutCubic,
               debugShowCheckedModeBanner: false,
               theme: buildTheme(Brightness.light),
               darkTheme: buildTheme(Brightness.dark),
