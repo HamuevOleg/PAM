@@ -1,3 +1,4 @@
+import 'package:run_baza/widgets/app_shell.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:run_baza/forms/validators.dart';
@@ -25,7 +26,7 @@ void main() {
     await fill(tester, 'login-email', 'runner@example.com');
     await tapVisible(tester, find.byKey(const Key('login-register')));
     expect(find.byKey(const Key('register-submit')), findsOneWidget);
-    expect(find.byType(NavigationBar), findsNothing);
+    expect(find.byType(AppShell), findsNothing);
     await tapVisible(tester, find.byKey(const Key('register-login')));
     expect(router.routeInformationProvider.value.uri.path, '/login');
     expect(

@@ -1,5 +1,7 @@
 import 'support/test_app.dart';
 
+import 'package:run_baza/screens/transfers_index_screen.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:run_baza/main.dart';
@@ -42,6 +44,7 @@ void main() {
     DistanceScreen(id: races[6].id, distance: 42.2),
     RaceDetailsScreen(id: races[2].id),
     DistanceScreen(id: races[2].id, distance: 10),
+    const TransfersIndexScreen(),
   ];
   for (final (width, brightness, scale) in [
     (320.0, Brightness.light, 1.2),

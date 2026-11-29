@@ -1,3 +1,5 @@
+import 'package:run_baza/widgets/app_shell.dart';
+
 import 'support/test_app.dart';
 
 import 'package:flutter/material.dart';
@@ -99,7 +101,7 @@ void main() {
     tester,
   ) async {
     final router = await launch(tester, '/login');
-    expect(find.byType(NavigationBar), findsNothing);
+    expect(find.byType(AppShell), findsNothing);
     await tapVisible(tester, find.byKey(const Key('login-submit')));
     expect(find.text('Не менее 6 символов'), findsOneWidget);
     expect(router.routeInformationProvider.value.uri.path, '/login');
@@ -123,7 +125,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(router.routeInformationProvider.value.uri.path, '/home');
     expect(router.canPop(), isFalse);
-    expect(find.byType(NavigationBar), findsOneWidget);
+    expect(find.byType(AppShell), findsOneWidget);
   });
   testWidgets('Branches retain filter, scroll, detail ID and back stack', (
     tester,

@@ -1,3 +1,4 @@
+import 'package:run_baza/widgets/app_shell.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -118,7 +119,7 @@ void main() {
     await tapKey('logout');
     await tester.tap(find.text('Выйти'));
     await tester.pumpAndSettle();
-    expect(find.byType(NavigationBar), findsNothing);
+    expect(find.byType(AppShell), findsNothing);
     await route('/races/unknown');
     await shot('18-not-found');
     await route('/home');

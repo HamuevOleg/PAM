@@ -1,0 +1,28 @@
+Validated on iPhone 17 Pro simulator, iOS 26.5.
+Isolated Hono API on port 8090.
+
+Xcode build done.                                           28.0s
+flutter: 00:00 +0: Lab 6 redesign with real backend and recovery
+flutter: Captured 01-login
+flutter: Captured 02-registration
+flutter: Captured 03-home-server
+flutter: Captured 03a-race-details
+flutter: Captured 03b-distance
+flutter: Captured 03c-transfers
+flutter: Captured 03d-transfer-detail
+flutter: Captured 04-page-one
+flutter: Captured 05-page-two
+flutter: Captured 06-server-search
+flutter: Captured 07-plan-created
+flutter: Captured 08-profile
+flutter: Captured 08a-profile-edited
+flutter: Captured 08b-dark-home
+flutter: Captured 09-server-stopped
+flutter: Captured 10-retry-restored
+flutter: Captured 11-token-restored
+flutter: Captured 12-expired-session
+flutter: Captured 13-wrong-password
+flutter: Captured 14-persisted-plan
+flutter: Captured 15-logout
+flutter: 01:06 +2: All tests passed!
+All tests passed.
