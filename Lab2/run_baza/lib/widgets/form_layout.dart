@@ -36,12 +36,23 @@ class FormLayout extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Eyebrow(eyebrow),
-              const SizedBox(height: 16),
-              Text(title, style: Theme.of(context).textTheme.headlineLarge),
-              const SizedBox(height: 12),
-              Text(description),
-              const SizedBox(height: 26),
+              CutPanel(
+                color: Theme.of(context).colorScheme.primaryContainer,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Eyebrow(eyebrow),
+                    const SizedBox(height: 14),
+                    Text(
+                      title,
+                      style: Theme.of(context).textTheme.headlineMedium,
+                    ),
+                    const SizedBox(height: 10),
+                    Text(description),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 24),
               for (final field in fields)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 18),

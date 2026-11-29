@@ -26,114 +26,77 @@ Future<void> main() async {
   runApp(RunBazaApp(session: session));
 }
 
-// Samepace reference: warm paper/orange in light, graphite/lime in dark.
-// All screens read these semantic colours, including in iOS dark mode.
+// Shared typography, surfaces and motion for the entire app.
 ThemeData buildTheme(Brightness brightness) {
   final dark = brightness == Brightness.dark;
   final scheme =
       ColorScheme.fromSeed(
-        seedColor: const Color(0xFFA44920),
+        seedColor: const Color(0xFF536D36),
         brightness: brightness,
       ).copyWith(
-        primary: dark ? const Color(0xFFE4FF00) : const Color(0xFFA44920),
-        onPrimary: dark ? const Color(0xFF141414) : Colors.white,
-        surface: dark ? const Color(0xFF141414) : const Color(0xFFF5F1E8),
-        onSurface: dark ? const Color(0xFFF8F8F5) : const Color(0xFF202020),
+        primary: dark ? const Color(0xFFD6F26B) : const Color(0xFF334C35),
+        onPrimary: dark ? const Color(0xFF17251F) : Colors.white,
+        surface: dark ? const Color(0xFF121B18) : const Color(0xFFF6F5EF),
+        onSurface: dark ? const Color(0xFFF4F6EC) : const Color(0xFF182920),
         onSurfaceVariant: dark
-            ? const Color(0xFFB8B8B4)
-            : const Color(0xFF69645C),
-        surfaceContainerLow: dark ? const Color(0xFF202020) : Colors.white,
+            ? const Color(0xFFA8B6AC)
+            : const Color(0xFF66736A),
+        surfaceContainerLow: dark ? const Color(0xFF1D2923) : Colors.white,
         surfaceContainer: dark
-            ? const Color(0xFF2B2B2B)
-            : const Color(0xFFEDE7DC),
+            ? const Color(0xFF24352B)
+            : const Color(0xFFECEEE5),
         surfaceContainerHighest: dark
-            ? const Color(0xFF393D26)
-            : const Color(0xFFF0DDC8),
+            ? const Color(0xFF334334)
+            : const Color(0xFFE4EBCF),
         primaryContainer: dark
-            ? const Color(0xFF34391C)
-            : const Color(0xFFFAE9DB),
+            ? const Color(0xFF364924)
+            : const Color(0xFFE1EDBC),
         onPrimaryContainer: dark
-            ? const Color(0xFFE4FF00)
-            : const Color(0xFFA44920),
-        tertiary: dark ? const Color(0xFFFF8058) : const Color(0xFFA33D19),
+            ? const Color(0xFFD6F26B)
+            : const Color(0xFF334C35),
+        tertiary: dark ? const Color(0xFFFFBA8F) : const Color(0xFF9B4F2F),
         tertiaryContainer: dark
-            ? const Color(0xFF392C21)
-            : const Color(0xFFFFE5D8),
+            ? const Color(0xFF3D3028)
+            : const Color(0xFFF5E7DC),
         onTertiaryContainer: dark
-            ? const Color(0xFFFFCEB8)
-            : const Color(0xFF70270F),
+            ? const Color(0xFFFFD9BF)
+            : const Color(0xFF6C3927),
         outlineVariant: dark
-            ? const Color(0xFF40403B)
-            : const Color(0xFFDED6CA),
+            ? const Color(0xFF394B40)
+            : const Color(0xFFDDE3D8),
       );
   final base = ThemeData(useMaterial3: true, colorScheme: scheme);
+  TextStyle type(
+    double size,
+    FontWeight weight, {
+    double height = 1.15,
+    double spacing = 0,
+  }) => TextStyle(
+    fontSize: size,
+    fontWeight: weight,
+    height: height,
+    letterSpacing: spacing,
+    color: scheme.onSurface,
+  );
   final text = base.textTheme
       .apply(bodyColor: scheme.onSurface, displayColor: scheme.onSurface)
       .copyWith(
-        displaySmall: TextStyle(
-          fontSize: 42,
-          height: 1.02,
-          letterSpacing: -1.8,
-          fontWeight: FontWeight.w800,
-          color: scheme.onSurface,
-        ),
-        headlineLarge: TextStyle(
-          fontSize: 34,
-          height: 1.07,
-          letterSpacing: -1.3,
-          fontWeight: FontWeight.w700,
-          color: scheme.onSurface,
-        ),
-        headlineMedium: TextStyle(
-          fontSize: 28,
-          height: 1.12,
-          letterSpacing: -0.9,
-          fontWeight: FontWeight.w700,
-          color: scheme.onSurface,
-        ),
-        titleLarge: TextStyle(
-          fontSize: 22,
-          height: 1.2,
-          letterSpacing: -0.6,
-          fontWeight: FontWeight.w700,
-          color: scheme.onSurface,
-        ),
-        titleMedium: TextStyle(
-          fontSize: 17,
-          height: 1.25,
-          fontWeight: FontWeight.w600,
-          color: scheme.onSurface,
-        ),
-        bodyLarge: TextStyle(
-          fontSize: 16,
-          height: 1.5,
-          color: scheme.onSurface,
-        ),
-        bodyMedium: TextStyle(
-          fontSize: 14,
-          height: 1.45,
-          color: scheme.onSurface,
-        ),
-        labelSmall: TextStyle(
-          fontSize: 10,
-          letterSpacing: 1.1,
-          fontWeight: FontWeight.w700,
-          color: scheme.onSurfaceVariant,
-        ),
+        displaySmall: type(44, FontWeight.w800, spacing: -2, height: 1.04),
+        headlineLarge: type(34, FontWeight.w800, spacing: -1.3),
+        headlineMedium: type(27, FontWeight.w700, spacing: -.8),
+        titleLarge: type(22, FontWeight.w700, spacing: -.6),
+        titleMedium: type(16, FontWeight.w600),
+        bodyLarge: type(16, FontWeight.w400, height: 1.5),
+        bodyMedium: type(14, FontWeight.w400, height: 1.5),
+        labelSmall: type(
+          10,
+          FontWeight.w700,
+          spacing: 1.1,
+        ).copyWith(color: scheme.onSurfaceVariant),
       );
-  const shape = RoundedRectangleBorder(
-    borderRadius: BorderRadius.all(Radius.circular(4)),
-  );
+  final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(18));
   return base.copyWith(
     textTheme: text,
-    navigationBarTheme: NavigationBarThemeData(
-      height: 68,
-      backgroundColor: scheme.surface,
-      indicatorColor: scheme.primaryContainer,
-      labelTextStyle: const WidgetStatePropertyAll(
-        TextStyle(fontSize: 10, fontWeight: FontWeight.w600),
-      ),
-    ),
     scaffoldBackgroundColor: scheme.surface,
     appBarTheme: AppBarTheme(
       backgroundColor: scheme.surface,
@@ -142,6 +105,7 @@ ThemeData buildTheme(Brightness brightness) {
       scrolledUnderElevation: 0,
       centerTitle: false,
       titleTextStyle: text.titleMedium,
+      toolbarHeight: 64,
     ),
     dividerTheme: DividerThemeData(
       color: scheme.outlineVariant,
@@ -150,14 +114,14 @@ ThemeData buildTheme(Brightness brightness) {
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
-        minimumSize: const Size(44, 50),
+        minimumSize: const Size(48, 54),
         shape: shape,
-        textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+        textStyle: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
       ),
     ),
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
-        minimumSize: const Size(44, 50),
+        minimumSize: const Size(48, 54),
         shape: shape,
         side: BorderSide(color: scheme.outlineVariant),
       ),
@@ -169,23 +133,37 @@ ThemeData buildTheme(Brightness brightness) {
       elevation: 0,
       color: scheme.surfaceContainerLow,
       margin: const EdgeInsets.only(bottom: 12),
-      shape: RoundedRectangleBorder(
-        side: BorderSide(color: scheme.outlineVariant),
-        borderRadius: BorderRadius.circular(4),
-      ),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+    ),
+    chipTheme: base.chipTheme.copyWith(
+      shape: const StadiumBorder(),
+      side: BorderSide.none,
+      backgroundColor: scheme.surfaceContainerLow,
+      selectedColor: scheme.primaryContainer,
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+    ),
+    snackBarTheme: SnackBarThemeData(
+      behavior: SnackBarBehavior.fixed,
+      shape: shape,
+      backgroundColor: scheme.onSurface,
+      contentTextStyle: TextStyle(color: scheme.surface),
     ),
     inputDecorationTheme: InputDecorationTheme(
       errorMaxLines: 3,
       filled: true,
       fillColor: scheme.surfaceContainerLow,
-      contentPadding: const EdgeInsets.all(16),
+      contentPadding: const EdgeInsets.all(19),
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(18),
         borderSide: BorderSide(color: scheme.outlineVariant),
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(18),
         borderSide: BorderSide(color: scheme.outlineVariant),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(18),
+        borderSide: BorderSide(color: scheme.primary, width: 1.5),
       ),
     ),
   );

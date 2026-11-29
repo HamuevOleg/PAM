@@ -28,7 +28,11 @@ class DistanceOption extends StatelessWidget {
       child: OutlinedButton(
         key: ValueKey('distance-${profile.number}'),
         style: OutlinedButton.styleFrom(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.all(18),
+          side: BorderSide.none,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(24),
+          ),
           backgroundColor: profile.isHalf
               ? s.surfaceContainerHighest
               : s.primaryContainer,
@@ -47,7 +51,7 @@ class DistanceOption extends StatelessWidget {
                 Icon(Icons.arrow_outward, size: 18, color: s.primary),
               ],
             ),
-            RaceEmblem(motif: motifForRace(race, distance), height: 108),
+            RaceEmblem(motif: motifForRace(race, distance), height: 90),
             const SizedBox(height: 8),
             Text(race.locationLabel, style: t.textTheme.labelSmall),
             const SizedBox(height: 5),
