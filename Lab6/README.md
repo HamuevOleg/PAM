@@ -103,5 +103,7 @@ Screenshots from this run are stored in `Lab6/evidence/ios`.
 
 - [Word report](Reports/PAM_L6_HamuevOleg.docx)
 - [PDF report](Reports/PAM_L6_HamuevOleg.pdf)
+- [Consolidated Labs 2 through 6 report (Word)](Reports/PAM_L2-L6_HamuevOleg.docx)
+- [Consolidated Labs 2 through 6 report (PDF)](Reports/PAM_L2-L6_HamuevOleg.pdf)
 
 The 16-page report covers the full project, the Lab 6 redesign, swipe navigation, account appearance, real iOS screenshots and recorded verification results.

@@ -7,7 +7,7 @@
 
 ## Topic
 
-The description below is the product plan. The current Lab 5 build uses a local
+The description below is the product plan. The current Lab 6 build uses a local
 TypeScript/Hono API and SQLite. The race catalog is demonstration data. Driver
 offers and passenger requests are private records, not confirmed bookings.
 
@@ -74,7 +74,8 @@ RunBaza puts everything in one place on the runner's phone.
 
 The idea is based on an existing static web prototype - a "departures board" style race index
 for the Chișinău running community. This project re-implements the concept as a native-feeling
-mobile application with offline access, notifications and interactive carpooling.
+mobile application with persistent accounts, personal plans and carpool records.
+Offline caching and notifications remain future work.
 
 ## Roadmap
 
@@ -83,8 +84,9 @@ mobile application with offline access, notifications and interactive carpooling
 - [x] UI: Home board and Race Index screens
 - [x] Race Details and Transfer screens
 - [x] In-memory repository layer and shared personal plan
+- [x] HTTP repositories, authentication and persistent server data
 - [ ] Notifications and reminders
-- [ ] Testing, polishing, final presentation
+- [x] Testing, interface redesign and final project demonstration
 
 
 ## Laboratory work
@@ -96,6 +98,11 @@ mobile application with offline access, notifications and interactive carpooling
 | [Lab 3](Lab3/README.md) | Router, five stateful tabs, forms, validation, iOS evidence and defense guide | Ready |
 | [Lab 4](Lab4/README.md) | Shared state, repository CRUD, error recovery and redesigned profile | Ready |
 | [Lab 5](Lab5/README.md) | Hono backend, real auth, HTTP CRUD, server search and pagination | Ready |
+| [Lab 6](Lab6/README.md) | Interface redesign, swipe navigation, account sheet, themes and final report | Ready |
+
+The consolidated report for Labs 2 through 6 is available as
+[Word](Lab6/Reports/PAM_L2-L6_HamuevOleg.docx) and
+[PDF](Lab6/Reports/PAM_L2-L6_HamuevOleg.pdf).
 
 ## Development and CI
 
@@ -110,6 +117,8 @@ The current app continues in `Lab2/run_baza`. Lab 3 added navigation and forms;
 Lab 4 added repository-backed state and profile preferences. Lab 5 replaces the
 runtime mocks with HTTP, adds account creation, login and persistent server data.
 Start the API before opening the app; see [Lab 5 instructions](Lab5/README.md).
-Offline data caching is reserved for Lab 6. Lab 2 is preserved in `lab/2-runbaza-ui`.
+Lab 6 adds the final redesign, swipe navigation, account sheet and appearance
+controls. See the [Lab 6 demonstration](Lab6/README.md). Offline caching remains
+future work. Lab 2 is preserved in `lab/2-runbaza-ui`.
 
 ![RunBaza interface](Lab2/evidence/redesign-2026-09-28/preview.jpg)
